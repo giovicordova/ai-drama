@@ -1,4 +1,5 @@
-# Tracked Threads — last updated 2026-12-24 07:00 Europe/Rome
+# Tracked Threads — last updated 2026-12-24 13:00 Europe/Rome
+<!-- 2026-12-24 13:00 run: SKIP — no material movement since 07:00 (Christmas Eve; no new lab primaries, no benchmark/board move, no policy primary; no active thread crossed its Watch for). No thread fields changed this slot. -->
 
 Continuity state for the AI/LLM briefing. Read first, rewritten last, on every run
 (including skips). Committed to the repo so cloud runs share memory. Keep it small —

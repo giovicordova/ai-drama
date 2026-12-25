@@ -1,4 +1,5 @@
-# Tracked Threads — last updated 2026-12-25 07:00 Europe/Rome
+# Tracked Threads — last updated 2026-12-25 13:00 Europe/Rome
+<!-- 2026-12-25 13:00 run: SKIP — Christmas Day, labs quiet, nothing moved since the 07:00 skip. No primary dated 24–25 Dec: OpenAI /news RSS newest still the two 23 Dec items; Anthropic /news newest still the 21 Dec Opus 5.6 cluster; HF new-models feed only community quants/derivatives (NemoChonk-Flash GGUF, a DeepSeek-V4 GGUF, Qwen/Nemotron finetunes); AA /changelog newest still 24 Dec (DeepRSI v1.1 already POSTED 24 Dec 20:00), Intelligence Index #1 unchanged (Opus 5.6 at 65). No EU/US policy primary dated 24–25 Dec. No active thread crossed its Watch for. -->
 <!-- 2026-12-25 07:00 run: SKIP — Christmas Day, labs quiet. No primary dated 25 Dec: OpenAI /news RSS newest still the two 23 Dec items; Anthropic /news newest still the 21 Dec Opus 5.6 cluster; HF new-models feed only community quants/derivatives; AA /changelog newest still 24 Dec (DeepRSI v1.1 already POSTED 24 Dec 20:00; dfs-flash1 no score), Intelligence Index #1 unchanged (Opus 5.6 at 65). No active thread crossed its Watch for. -->
 
 Continuity state for the AI/LLM briefing. Read first, rewritten last, on every run

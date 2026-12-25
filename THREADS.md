@@ -1,5 +1,5 @@
-# Tracked Threads — last updated 2026-12-24 20:00 Europe/Rome
-<!-- 2026-12-24 20:00 run: POST — opened T45 (independent recursive-self-improvement / RSI benchmarking): Artificial Analysis added DeepRSI v1.1 (a long-horizon RSI benchmark from Hillclimb); Claude Opus 5.6 #1 at 1987 Elo, GPT-6.3 Astra 1794, Opus 5.5 1694, starter fixed at 1000. No new lab primary dated 24 Dec (OpenAI RSS/Anthropic news unchanged; HF only community repos); AA Intelligence Index #1 unchanged (Opus 5.6 at 65). No existing active thread crossed its Watch for. -->
+# Tracked Threads — last updated 2026-12-25 07:00 Europe/Rome
+<!-- 2026-12-25 07:00 run: SKIP — Christmas Day, labs quiet. No primary dated 25 Dec: OpenAI /news RSS newest still the two 23 Dec items; Anthropic /news newest still the 21 Dec Opus 5.6 cluster; HF new-models feed only community quants/derivatives; AA /changelog newest still 24 Dec (DeepRSI v1.1 already POSTED 24 Dec 20:00; dfs-flash1 no score), Intelligence Index #1 unchanged (Opus 5.6 at 65). No active thread crossed its Watch for. -->
 
 Continuity state for the AI/LLM briefing. Read first, rewritten last, on every run
 (including skips). Committed to the repo so cloud runs share memory. Keep it small —
